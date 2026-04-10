@@ -1,26 +1,29 @@
 :root {
     /* Brand Colors */
-    --primary-blue: #0c2340; /* Deep blue - trust, professionalism */
-    --saffron: #E57200;      /* Accent saffron */
-    --green: #2B7A4B;        /* Accent subtle green */
-    
+    --primary-blue: #0c2340;
+    /* Deep blue - trust, professionalism */
+    --saffron: #E57200;
+    /* Accent saffron */
+    --green: #2B7A4B;
+    /* Accent subtle green */
+
     /* Neutrals */
     --white: #ffffff;
     --text-main: #1f2937;
     --text-muted: #4b5563;
     --bg-light: #f9fafb;
     --border-color: #e5e7eb;
-    
+
     /* Typography */
     --font-heading: 'Outfit', sans-serif;
     --font-body: 'Inter', sans-serif;
-    
+
     /* Spacing & Layout */
     --transition: 0.3s ease;
     --border-radius: 8px;
-    --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
-    --shadow-md: 0 8px 16px -4px rgba(0,0,0,0.05);
-    --shadow-lg: 0 20px 25px -5px rgba(0,0,0,0.1), 0 8px 10px -6px rgba(0,0,0,0.1);
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 8px 16px -4px rgba(0, 0, 0, 0.05);
+    --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
 }
 
 * {
@@ -41,7 +44,12 @@ body {
     -webkit-font-smoothing: antialiased;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
     font-family: var(--font-heading);
     font-weight: 700;
     line-height: 1.2;
@@ -149,12 +157,22 @@ img {
     color: var(--saffron);
 }
 
-.desktop-only { display: flex; }
-.mobile-only { display: none; }
+.desktop-only {
+    display: flex;
+}
+
+.mobile-only {
+    display: none;
+}
 
 @media (max-width: 768px) {
-    .desktop-only { display: none !important; }
-    .mobile-only { display: block; }
+    .desktop-only {
+        display: none !important;
+    }
+
+    .mobile-only {
+        display: block;
+    }
 }
 
 /* Navbar */
@@ -181,7 +199,7 @@ img {
 }
 
 .brand-logo {
-    height: 48px;
+    height: 75px;
     mix-blend-mode: multiply;
 }
 
@@ -266,23 +284,29 @@ img {
 
 .hero-title {
     font-size: 3rem;
-    margin-bottom: 24px;
-    line-height: 1.15;
+    margin-bottom: 20px;
+    line-height: 1.2;
 }
 
 .hero-subtitle {
-    font-size: 1.125rem;
+    font-size: 1.1rem;
     color: var(--text-muted);
-    margin-bottom: 32px;
+    margin-bottom: 30px;
     max-width: 90%;
-    line-height: 1.8;
+    line-height: 1.6;
 }
 
 .hero-actions {
     display: flex;
     gap: 16px;
-    margin-bottom: 56px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
 }
+
+.hero-content {
+    max-width: 650px;
+}
+
 
 .trust-signals {
     display: grid;
@@ -319,6 +343,43 @@ img {
     color: var(--text-muted);
 }
 
+.trust-section {
+    padding: 80px 20px;
+    background: #f8fafc;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2rem;
+    margin-bottom: 40px;
+    color: #0f172a;
+}
+
+.trust-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.trust-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    text-align: left;
+}
+
+.trust-card h3 {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+    color: #2563eb;
+}
+
+.trust-card p {
+    font-size: 0.95rem;
+    color: #475569;
+}
+
 .image-grid {
     position: relative;
     display: flex;
@@ -348,66 +409,48 @@ img {
 }
 
 /* Services Section */
+.services-section {
+    padding: 80px 20px;
+    background: white;
+    text-align: center;
+}
+
+.section-subtitle {
+    color: #64748b;
+    margin-bottom: 40px;
+}
+
 .services-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 40px;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
 }
 
 .service-card {
-    background-color: var(--white);
-    padding: 48px;
+    background: #f8fafc;
+    padding: 30px;
     border-radius: 12px;
-    box-shadow: var(--shadow-sm);
-    border: 1px solid var(--border-color);
-    transition: var(--transition);
+    text-align: left;
+    transition: 0.3s ease;
+    border: 1px solid #e2e8f0;
 }
 
 .service-card:hover {
-    box-shadow: var(--shadow-lg);
-    border-color: var(--primary-blue);
-    transform: translateY(-4px);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
 }
 
-.service-icon {
-    width: 56px;
-    height: 56px;
-    border-radius: 8px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 1.75rem;
-    margin-bottom: 24px;
+.service-card h3 {
+    margin-bottom: 10px;
+    color: #0f172a;
 }
 
-.box-saffron { background-color: rgba(229, 114, 0, 0.1); color: var(--saffron); }
-.box-blue { background-color: rgba(12, 35, 64, 0.1); color: var(--primary-blue); }
-.box-green { background-color: rgba(43, 122, 75, 0.1); color: var(--green); }
-.box-dark { background-color: rgba(31, 41, 55, 0.1); color: var(--text-main); }
-
-.service-title {
-    font-size: 1.5rem;
-    margin-bottom: 20px;
+.service-card p {
+    color: #475569;
+    font-size: 0.95rem;
 }
 
-.service-list {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-}
 
-.service-list li {
-    display: flex;
-    align-items: flex-start;
-    gap: 12px;
-    color: var(--text-muted);
-}
-
-.service-list li i {
-    color: var(--primary-blue);
-    font-size: 1.25rem;
-    margin-top: 2px;
-}
 
 /* Why Us Section */
 .why-us-container {
@@ -498,7 +541,7 @@ img {
 }
 
 .cta-banner {
-    border-bottom: 1px solid rgba(255,255,255,0.1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
     padding-bottom: 60px;
     margin-bottom: 60px;
 }
@@ -519,7 +562,7 @@ img {
 }
 
 .cta-text p {
-    color: rgba(255,255,255,0.8);
+    color: rgba(255, 255, 255, 0.8);
     font-size: 1.125rem;
     max-width: 500px;
 }
@@ -541,7 +584,8 @@ img {
 .footer-logo {
     height: 48px;
     border-radius: 4px;
-    background: white; /* In case logo has dark text */
+    background: white;
+    /* In case logo has dark text */
     padding: 4px;
 }
 
@@ -552,11 +596,12 @@ img {
 }
 
 .foot-desc {
-    color: rgba(255,255,255,0.7);
+    color: rgba(255, 255, 255, 0.7);
     max-width: 350px;
 }
 
-.footer-links h4, .footer-contact h4 {
+.footer-links h4,
+.footer-contact h4 {
     color: white;
     font-size: 1.25rem;
     margin-bottom: 24px;
@@ -569,7 +614,7 @@ img {
 }
 
 .footer-links a {
-    color: rgba(255,255,255,0.7);
+    color: rgba(255, 255, 255, 0.7);
 }
 
 .footer-links a:hover {
@@ -586,7 +631,7 @@ img {
     display: flex;
     align-items: flex-start;
     gap: 12px;
-    color: rgba(255,255,255,0.7);
+    color: rgba(255, 255, 255, 0.7);
 }
 
 .contact-item i {
@@ -596,30 +641,69 @@ img {
 }
 
 .footer-bottom {
-    border-top: 1px solid rgba(255,255,255,0.1);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
     padding: 24px 0;
     text-align: center;
-    color: rgba(255,255,255,0.5);
+    color: rgba(255, 255, 255, 0.5);
     font-size: 0.875rem;
 }
 
+
 /* Responsive adjustments */
 @media (max-width: 1024px) {
-    .hero-title { font-size: 2.5rem; }
-    .hero-container { gap: 40px; }
-    .trust-signals { grid-template-columns: repeat(2, 1fr); }
-    .services-grid { grid-template-columns: 1fr; }
+    .hero-title {
+        font-size: 2.5rem;
+    }
+
+    .hero-container {
+        gap: 40px;
+    }
+
+    .trust-signals {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
 }
 
 @media (max-width: 768px) {
-    .section-padding { padding: 60px 0; }
-    .hero-container { grid-template-columns: 1fr; }
-    .image-grid { display: none; } /* Simplified hero on mobile */
-    .why-us-container { grid-template-columns: 1fr; }
-    .cta-container { flex-direction: column; text-align: center; gap: 32px; padding: 32px 24px; }
-    .cta-text p { margin: 0 auto; }
-    .footer-content { grid-template-columns: 1fr; }
-    .nav-links.desktop-only { display: none; }
+    .section-padding {
+        padding: 60px 0;
+    }
+
+    .hero-container {
+        grid-template-columns: 1fr;
+    }
+
+    .image-grid {
+        display: none;
+    }
+
+    /* Simplified hero on mobile */
+    .why-us-container {
+        grid-template-columns: 1fr;
+    }
+
+    .cta-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 32px;
+        padding: 32px 24px;
+    }
+
+    .cta-text p {
+        margin: 0 auto;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-links.desktop-only {
+        display: none;
+    }
 }
 
 /* WhatsApp Integration */
